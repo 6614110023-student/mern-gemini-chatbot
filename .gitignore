@@ -1,0 +1,8 @@
+/client/node_modules
+/client/.gitignore
+/client/README.md
+/client/package-lock.json
+
+/server/node_modules
+/server/.env.development
+/server/package-lock.json
